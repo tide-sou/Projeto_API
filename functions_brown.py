@@ -17,15 +17,20 @@ def registar_uma_consulta():
 	valido = False
 
 	while not valido:
-		try:
-			dia = int(input("Dia (1-5): "))
-			profissional = int(input("Profissional (1-3): "))
-			if 1 <= dia <= 5 and 1<= profissional <= 3:
-				valido = True
+		
+			opcao_dia = input("Dia (1-5): ")
+			opcao_profissional = input("Profissional (1-3): ")
+
+			if opcao_dia.isdigit() and opcao_profissional.isdigit():
+				dia = int(opcao_dia)
+				profissional = int(opcao_profissional)
+				if 1 <= dia <= 5 and 1<= profissional <= 3:
+					valido = True			
+				else:
+					print("O dia tem de estar entre 1 e 5 e o professional entre 1 e 3.")
 			else:
-				print("O dia tem de estar entre 1 e 5 e o professional entre 1 e 3.")
-		except ValueError:
-			print("Entrada inválida. Escreva números.")
+				print("Entrada inválida. O dia tem de ser um numero entre 1 e 5 e o professional um numero entre 1 e 3.")
+				#time.sleep(1.5)
 	
 	dia -= 1
 	profissional -= 1
@@ -52,18 +57,30 @@ def cancelar_uma_consulta():
 	dia = 0
 	profissional = 0
 	valido = False
+
+	#    if opcao.isdigit():
+    #    menu = int(opcao)
+    #else:
+    #    menu = 0
+    #    print("Entrada inválida. Por favor, insira um numero entre 1 a 6.")
+    #    time.sleep(1.5)
 	
 	while not valido:
-		try:
-			dia = int(input("Dia (1-5): "))
-			profissional = int(input("Profissional (1-3): "))
-			if 1 <= dia <= 5 and 1<= profissional <= 3:
-				valido = True
-			else:
-				print("O dia tem de estar entre 1 e 5 e o professional entre 1 e 3.")
-		except ValueError:
-				print("Entrada inválida. Escreva números.")
 		
+			opcao_dia = input("Dia (1-5): ")
+			opcao_profissional = input("Profissional (1-3): ")
+
+			if opcao_dia.isdigit() and opcao_profissional.isdigit():
+				dia = int(opcao_dia)
+				profissional = int(opcao_profissional)
+				if 1 <= dia <= 5 and 1<= profissional <= 3:
+					valido = True			
+				else:
+					print("O dia tem de estar entre 1 e 5 e o professional entre 1 e 3.")
+			else:
+				print("Entrada inválida. O dia tem de ser um numero entre 1 e 5 e o professional um numero entre 1 e 3.")
+    			#time.sleep(1.5)
+
 	dia -= 1
 	profissional -= 1
 	
