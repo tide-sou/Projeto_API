@@ -1,4 +1,5 @@
 
+
 def registar_uma_consulta():
 	print(r"""
 	Deseja marcar consulta para que dia e para que profissional

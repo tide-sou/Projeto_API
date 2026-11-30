@@ -5,12 +5,13 @@
 #• Informar o utilizador quando selecionar uma opção inválida.
 
 import time
+from functions_ramos import option4
 
 menu = 0
-limite_de_consultas_diarias = [0,0,0] # Cada um destes valores é o limite diario respetivo de cada profissional
+limite_de_consultas_diarias = [10,10,10] # Cada um destes valores é o limite diario respetivo de cada profissional
 profissionais = ['Dra. Ana Silva', 'Dr. Rui Costa', 'Dra. Marta Reis']
 especialidades = ['Medicina Geral', 'Dermatologia', 'Pediatria']
-dias = []
+dias = ["segunda", "terça", "quarta", "quinta", "sexta"]
 consultas = [
     [0, 0, 0, 0, 0],
     [0, 0, 0, 0, 0],
@@ -50,7 +51,8 @@ while menu != 6:
     elif menu == 3:
         print("Função do Brown") # fazer função Função do Brown
     elif menu == 4:
-        print("Função do Ramos") # fazer função Função do Ramos
+        option4(consultas, profissionais, dias, limite_de_consultas_diarias)
+        input("\nPrima Enter para continuar...")
     elif menu == 5:
         print("Função do Jony") # fazer função Função do Jony
     elif menu == 6:
