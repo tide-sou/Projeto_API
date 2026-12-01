@@ -1,6 +1,7 @@
 
 
-def registar_uma_consulta():
+def registar_uma_consulta(agenda, limite_diario):
+	import time
 	print(r"""
 	Deseja marcar consulta para que dia e para que profissional
 
@@ -29,20 +30,24 @@ def registar_uma_consulta():
 					valido = True			
 				else:
 					print("O dia tem de estar entre 1 e 5 e o professional entre 1 e 3.")
+					time.sleep(4.0)
 			else:
 				print("Entrada inválida. O dia tem de ser um numero entre 1 e 5 e o professional um numero entre 1 e 3.")
-				#time.sleep(1.5)
+				time.sleep(4.0)
 	
 	dia -= 1
 	profissional -= 1
 
-	if consultas[profissional][dia] >= limite_de_consultas_diarias[profissional]:
+	if agenda[profissional][dia] >= limite_diario[profissional]:
 		print("Limite de consultas atingido para este profissional\nPor favor tente marcar noutro dia ou com outro profissional")
+		time.sleep(4.0)
 	else: 
-		consultas[profissional][dia] += 1
+		agenda[profissional][dia] += 1
 		print("A sua consulta foi resgistada")
+		time.sleep(1.5)
 
-def cancelar_uma_consulta():
+def cancelar_uma_consulta(agenda):
+	import time
 	print(r"""
 	Deseja cancelar uma consulta para que dia e para que profissional
 	
@@ -78,15 +83,18 @@ def cancelar_uma_consulta():
 					valido = True			
 				else:
 					print("O dia tem de estar entre 1 e 5 e o professional entre 1 e 3.")
+					time.sleep(4.0)
 			else:
 				print("Entrada inválida. O dia tem de ser um numero entre 1 e 5 e o professional um numero entre 1 e 3.")
-    			#time.sleep(1.5)
+				time.sleep(4.0)
 
 	dia -= 1
 	profissional -= 1
 	
-	if consultas[profissional][dia] <= 0:
+	if agenda[profissional][dia] <= 0:
 			print("Este profissional não tem consultas este dia que possa cancelar")
+			time.sleep(3.0)
 	else: 
-		consultas[profissional][dia] -= 1
+		agenda[profissional][dia] -= 1
 		print("A sua consulta foi cancelada")
+		time.sleep(1.5)
