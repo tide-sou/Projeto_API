@@ -5,11 +5,11 @@ def registar_uma_consulta(agenda, limite_diario):
 	print(r"""
 	Deseja marcar consulta para que dia e para que profissional
 
-	Insira para o dia da semana:      Insira o profissional:
+	Insira o dia da semana:      Insira o profissional:
 
-	1 - Segunda-feira				  1 - Dra. Ana Silva - Medicina Geral
-	2 - Terça-feira					  2 - Dr. Rui Costa - Dermatologia
-	3 - Quarta-feira				  3 - Dra. Marta Reis - Pediatria
+	1 - Segunda-feira			 1 - Dra. Ana Silva - Medicina Geral
+	2 - Terça-feira				 2 - Dr. Rui Costa - Dermatologia
+	3 - Quarta-feira			 3 - Dra. Marta Reis - Pediatria
 	4 - Quinta-feira
 	5 - Sexta-feira
 
@@ -51,11 +51,11 @@ def cancelar_uma_consulta(agenda):
 	print(r"""
 	Deseja cancelar uma consulta para que dia e para que profissional
 	
-	Insira para o dia da semana:      Insira o profissional:
+	Insira o dia da semana:      Insira o profissional:
 	
-	1 - Segunda-feira				  1 - Dra. Ana Silva - Medicina Geral
-	2 - Terça-feira					  2 - Dr. Rui Costa - Dermatologia
-	3 - Quarta-feira				  3 - Dra. Marta Reis - Pediatria
+	1 - Segunda-feira			 1 - Dra. Ana Silva - Medicina Geral
+	2 - Terça-feira				 2 - Dr. Rui Costa - Dermatologia
+	3 - Quarta-feira			 3 - Dra. Marta Reis - Pediatria
 	4 - Quinta-feira
 	5 - Sexta-feira
 	
@@ -92,7 +92,7 @@ def cancelar_uma_consulta(agenda):
 	profissional -= 1
 	
 	if agenda[profissional][dia] <= 0:
-			print("Este profissional não tem consultas este dia que possa cancelar")
+			print("Este profissional não tem consultas neste dia que possa cancelar")
 			time.sleep(3.0)
 	else: 
 		agenda[profissional][dia] -= 1
