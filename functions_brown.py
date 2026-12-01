@@ -1,6 +1,6 @@
 
 
-def registar_uma_consulta(agenda, limite_diario):
+def marcar_uma_consulta(agenda, limite_diario):
 	import time
 	print(r"""
 	Deseja marcar consulta para que dia e para que profissional
@@ -43,7 +43,7 @@ def registar_uma_consulta(agenda, limite_diario):
 		time.sleep(4.0)
 	else: 
 		agenda[profissional][dia] += 1
-		print("A sua consulta foi resgistada")
+		print("A sua consulta foi marcada")
 		time.sleep(1.5)
 
 def cancelar_uma_consulta(agenda):
@@ -63,13 +63,6 @@ def cancelar_uma_consulta(agenda):
 	dia = 0
 	profissional = 0
 	valido = False
-
-	#    if opcao.isdigit():
-    #    menu = int(opcao)
-    #else:
-    #    menu = 0
-    #    print("Entrada inválida. Por favor, insira um numero entre 1 a 6.")
-    #    time.sleep(1.5)
 	
 	while not valido:
 		

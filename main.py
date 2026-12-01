@@ -7,7 +7,7 @@
 import time
 from functions_ramos import option4
 from functions_brown import cancelar_uma_consulta as cancelar
-from functions_brown import registar_uma_consulta as registar
+from functions_brown import marcar_uma_consulta as marcar
 
 menu = 0
 limite_de_consultas_diarias = [10,10,10] # Cada um destes valores é o limite diario respetivo de cada profissional
@@ -30,7 +30,7 @@ while menu != 6:
     Escolha uma opção:
 
     1. Consultar agendas
-    2. Registar uma consulta
+    2. Marcar uma consulta
     3. Cancelar uma consulta
     4. Apresentar estatística
     5. Definir nr máx de consultas/dia/profissional
@@ -49,7 +49,7 @@ while menu != 6:
     if menu == 1:
         print("Função do Jony") # fazer função Função do Jony
     elif menu == 2:
-        registar(consultas, limite_de_consultas_diarias)
+        marcar(consultas, limite_de_consultas_diarias)
     elif menu == 3:
         cancelar(consultas)
     elif menu == 4:
