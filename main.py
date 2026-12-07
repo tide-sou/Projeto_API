@@ -8,6 +8,8 @@ import time
 from functions_ramos import option4
 from functions_brown import cancelar_uma_consulta as cancelar
 from functions_brown import marcar_uma_consulta as marcar
+from functions_jony import consultar_agendas as consultar
+from functions_jony import definir_limite as limite
 
 menu = 0
 limite_de_consultas_diarias = [10,10,10] # Cada um destes valores é o limite diario respetivo de cada profissional
@@ -47,7 +49,7 @@ while menu != 6:
         time.sleep(1.5)
 
     if menu == 1:
-        print("Função do Jony") # fazer função Função do Jony
+        consultar(profissionais, consultas)
     elif menu == 2:
         marcar(consultas, limite_de_consultas_diarias)
     elif menu == 3:
@@ -56,7 +58,7 @@ while menu != 6:
         option4(consultas, profissionais, dias, limite_de_consultas_diarias)
         input("\nPrima Enter para continuar...")
     elif menu == 5:
-        print("Função do Jony") # fazer função Função do Jony
+        limite(profissionais, limite_de_consultas_diarias)
     elif menu == 6:
         print("Programa fechado.")
     else:
